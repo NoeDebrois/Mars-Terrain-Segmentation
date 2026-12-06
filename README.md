@@ -30,8 +30,9 @@ excluded from the metric.
 - augmentation with flips, rotations, and brightness and contrast changes.
 
 **Models.**
-- [`2_unet_baseline.ipynb`](notebooks/2_unet_baseline.ipynb): first U-Net, with a combined loss (cross-entropy, Dice
-  and IoU, weighted by class).
+- [`2_unet_baseline.ipynb`](notebooks/2_unet_baseline.ipynb): first U-Net pipeline, built from the course's starter
+  notebook on the cleaned data, with dilated convolutions, attention, auxiliary outputs and a class-weighted combined
+  loss.
 - [`3_unet_deep_supervision.ipynb`](notebooks/3_unet_deep_supervision.ipynb): a custom U-Net with dilated
   convolutions, attention, squeeze-and-excitation blocks, adaptive feature fusion and **deep supervision** (auxiliary
   outputs at several decoder levels).
